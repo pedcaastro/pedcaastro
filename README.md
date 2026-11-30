@@ -5,7 +5,7 @@
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=4FB3BF&center=true&vCenter=true&width=520&lines=Especialista+em+Intelig%C3%AAncia+Artificial;Agentes+de+IA+que+trabalham+de+verdade;LLMs+%7C+RAG+%7C+MCP+%7C+Automa%C3%A7%C3%A3o;Python+%7C+TypeScript+%7C+Go" alt="Typing SVG" /></a>
 
 <a href="https://www.linkedin.com/in/pedro-henrique-castro-oliveira-02696116a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<img src="https://img.shields.io/badge/Sert%C3%A3ozinho%20%E2%80%A2%20SP-2c5364?style=for-the-badge&logo=googlemaps&logoColor=white"/>
+<img src="https://img.shields.io/badge/Ribeir%C3%A3o%20Preto%20%E2%80%A2%20SP-2c5364?style=for-the-badge&logo=googlemaps&logoColor=white"/>
 
 </div>
 
