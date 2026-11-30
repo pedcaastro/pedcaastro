@@ -24,7 +24,7 @@ Sou engenheiro eletricista de formação e especialista em inteligência artific
 ### Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,ts,go,postgres,supabase,docker,git,vercel,flutter,dart,java,cpp&perline=12" />
+  <img src="https://skillicons.dev/icons?i=python,ts,go,postgres,docker,git,vercel,flutter,dart,java,cpp&perline=12" />
 </p>
 
 <p align="left">
@@ -32,6 +32,9 @@ Sou engenheiro eletricista de formação e especialista em inteligência artific
   <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white"/>
   <img src="https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white"/>
   <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
 </p>
 
 ### No que estou trabalhando
