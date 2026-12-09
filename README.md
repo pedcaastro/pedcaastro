@@ -13,7 +13,7 @@
 
 ### Sobre mim
 
-Sou engenheiro eletricista de formação e especialista em inteligência artificial. Meu negócio é pegar um processo que hoje depende de gente copiando e colando e transformar em agente que resolve sozinho. Gosto de colocar IA pra rodar em produção, não só em demo.
+Sou engenheiro eletricista de formação e especialista em inteligência artificial. Meu negócio é pegar um processo que hoje depende de gente copiando e colando e transformar em agente que resolve sozinho. 
 
 - 🤖 Agentes de IA, LLMs e automação de ponta a ponta
 - 🧠 RAG, integrações via MCP e orquestração de modelos
